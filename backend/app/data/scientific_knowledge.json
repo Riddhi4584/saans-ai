@@ -1,0 +1,111 @@
+{
+  "aqi_standards": {
+    "us_epa": {
+      "breakpoints_pm25": [
+        {"low": 0.0, "high": 12.0, "aqi_low": 0, "aqi_high": 50, "category": "Good"},
+        {"low": 12.1, "high": 35.4, "aqi_low": 51, "aqi_high": 100, "category": "Moderate"},
+        {"low": 35.5, "high": 55.4, "aqi_low": 101, "aqi_high": 150, "category": "Unhealthy for Sensitive Groups"},
+        {"low": 55.5, "high": 150.4, "aqi_low": 151, "aqi_high": 200, "category": "Unhealthy"},
+        {"low": 150.5, "high": 250.4, "aqi_low": 201, "aqi_high": 300, "category": "Very Unhealthy"},
+        {"low": 250.5, "high": 500.4, "aqi_low": 301, "aqi_high": 500, "category": "Hazardous"}
+      ]
+    },
+    "cpcb_india": {
+      "breakpoints_pm25": [
+        {"low": 0, "high": 30, "aqi_low": 0, "aqi_high": 50, "category": "Good"},
+        {"low": 31, "high": 60, "aqi_low": 51, "aqi_high": 100, "category": "Satisfactory"},
+        {"low": 61, "high": 90, "aqi_low": 101, "aqi_high": 200, "category": "Moderate"},
+        {"low": 91, "high": 120, "aqi_low": 201, "aqi_high": 300, "category": "Poor"},
+        {"low": 121, "high": 250, "aqi_low": 301, "aqi_high": 400, "category": "Very Poor"},
+        {"low": 251, "high": 500, "aqi_low": 401, "aqi_high": 500, "category": "Severe"}
+      ]
+    }
+  },
+  "emission_factors": {
+    "solo_petrol_car": {"co2_g_per_km": 170.0, "pm25_mg_per_km": 25.0, "nox_mg_per_km": 80.0, "cost_inr_per_km": 9.5},
+    "solo_diesel_car": {"co2_g_per_km": 185.0, "pm25_mg_per_km": 45.0, "nox_mg_per_km": 180.0, "cost_inr_per_km": 8.0},
+    "petrol_suv": {"co2_g_per_km": 240.0, "pm25_mg_per_km": 35.0, "nox_mg_per_km": 110.0, "cost_inr_per_km": 13.0},
+    "two_wheeler_ice": {"co2_g_per_km": 45.0, "pm25_mg_per_km": 18.0, "nox_mg_per_km": 50.0, "cost_inr_per_km": 2.8},
+    "carpool_3_people": {"co2_g_per_km": 56.7, "pm25_mg_per_km": 8.3, "nox_mg_per_km": 26.7, "cost_inr_per_km": 3.2},
+    "electric_car": {"co2_g_per_km": 48.0, "pm25_mg_per_km": 8.0, "nox_mg_per_km": 5.0, "cost_inr_per_km": 2.2},
+    "electric_two_wheeler": {"co2_g_per_km": 12.0, "pm25_mg_per_km": 3.0, "nox_mg_per_km": 1.0, "cost_inr_per_km": 0.6},
+    "cng_city_bus": {"co2_g_per_km": 28.0, "pm25_mg_per_km": 4.0, "nox_mg_per_km": 22.0, "cost_inr_per_km": 1.5},
+    "electric_metro_rail": {"co2_g_per_km": 14.0, "pm25_mg_per_km": 1.2, "nox_mg_per_km": 2.0, "cost_inr_per_km": 2.0},
+    "bicycle": {"co2_g_per_km": 0.0, "pm25_mg_per_km": 0.0, "nox_mg_per_km": 0.0, "cost_inr_per_km": 0.0},
+    "walking": {"co2_g_per_km": 0.0, "pm25_mg_per_km": 0.0, "nox_mg_per_km": 0.0, "cost_inr_per_km": 0.0}
+  },
+  "scientific_citations": [
+    {
+      "id": "who_2021_aqg",
+      "topic": "Ambient Air Pollution and Human Health Thresholds",
+      "source_title": "WHO Global Air Quality Guidelines (2021)",
+      "organization": "World Health Organization",
+      "key_finding": "Annual mean PM2.5 concentrations should not exceed 5 µg/m³; 24-hour average should not exceed 15 µg/m³. Short-term exposure to elevated PM2.5 triggers systemic inflammation and acute pulmonary/cardiovascular events.",
+      "reference_link": "https://www.who.int/publications/i/item/9789240034228"
+    },
+    {
+      "id": "cummings_waring_2020",
+      "topic": "Indoor Air Quality and Houseplants Myth",
+      "source_title": "Potted plants do not improve indoor air quality: a review and analysis of reported VOC removal efficiencies",
+      "organization": "Journal of Exposure Science & Environmental Epidemiology (Nature Publishing Group)",
+      "key_finding": "To match the ventilation rate of a standard residential room (approx. 1 air exchange per hour), one would need between 10 to 1000 plants per square meter of floor space. Potted plants have negligible impact on real-world indoor particulate matter (PM2.5) or VOC levels compared to actual ventilation or true HEPA filtration.",
+      "reference_link": "https://doi.org/10.1038/s41370-019-0175-9"
+    },
+    {
+      "id": "ashrae_62_2",
+      "topic": "Residential Ventilation and Filtration Rates",
+      "source_title": "ASHRAE Standard 62.2: Ventilation and Acceptable Indoor Air Quality in Residential Buildings",
+      "organization": "American Society of Heating, Refrigerating and Air-Conditioning Engineers",
+      "key_finding": "Effective particle filtration in occupied spaces requires true HEPA (MERV 17+) filtration providing at least 4 to 5 Air Changes per Hour (ACH) for severe ambient smog events to achieve >80% indoor PM2.5 reduction.",
+      "reference_link": "https://www.ashrae.org/technical-resources/standards-and-guidelines"
+    },
+    {
+      "id": "lancet_pollution_2022",
+      "topic": "Pollution Health Effects in South Asia and Global Burden",
+      "source_title": "The Lancet Commission on Pollution and Health: 2022 Update",
+      "organization": "The Lancet Planetary Health",
+      "key_finding": "Air pollution remains responsible for 6.67 million deaths globally per year. Household air pollution from biomass and solid fuel cooking combined with ambient winter boundary layer inversions dramatically compounds pediatric respiratory infections.",
+      "reference_link": "https://doi.org/10.1016/S2542-5196(22)00090-0"
+    },
+    {
+      "id": "arai_india_emissions_2020",
+      "topic": "Urban Transport Emission Factors for Indian Cities",
+      "source_title": "Emission Factor Development for Indian Vehicles",
+      "organization": "Automotive Research Association of India (ARAI) & MoEFCC",
+      "key_finding": "Private 4-wheel passenger vehicles emit 6x to 12x more CO2 and 15x more PM2.5 per passenger-km compared to mass metro transit and electric rapid buses under typical urban stop-and-go driving cycles.",
+      "reference_link": "https://www.araiindia.com"
+    }
+  ],
+  "faq_knowledge_chunks": [
+    {
+      "keywords": ["jogging", "running", "exercise", "workout", "outdoor sports", "walk"],
+      "question": "Is it safe to go jogging or exercise outdoors today?",
+      "guideline": "During high AQI (>150), heavy aerobic exercise significantly amplifies inhalation of fine particulates (PM2.5) deep into pulmonary alveoli because minute ventilation jumps from 6 L/min at rest to 60-100 L/min during running, bypassing nasal filtration through mouth breathing. When AQI is >150, substitute outdoor runs with indoor workouts using a HEPA purifier. If AQI is moderate (51-100), shift outdoor workouts to mid-afternoon (1:00 PM - 4:00 PM) when atmospheric boundary layers rise and ground-level pollution disperses, avoiding 6:00 AM - 9:00 AM morning inversions."
+    },
+    {
+      "keywords": ["indoor", "home", "improve air", "purifier", "hepa", "windows", "ventilation"],
+      "question": "How can I improve my home's indoor air quality during severe smog?",
+      "guideline": "1. Keep windows and external doors sealed during morning and evening inversion hours (6-10 AM, 7-11 PM). Ventilate briefly only during peak afternoon warmth (1-3 PM) if ambient PM2.5 dips. 2. Operate a True HEPA (High-Efficiency Particulate Air) filter sized for at least 4-5 Air Changes per Hour (CADR = Room Volume in cu. ft * 5 / 60). 3. Always run the kitchen exhaust/chimney during and for 15 minutes after cooking. 4. Strictly eliminate indoor combustion: avoid agarbatti (incense sticks), dhoop, mosquito coils, and scented paraffin candles, which emit high concentrations of benzene, formaldehyde, and ultrafine particles in sealed rooms."
+    },
+    {
+      "keywords": ["plants", "snake plant", "spider plant", "areca palm", "money plant", "air purifying plants"],
+      "question": "Do indoor plants clean or purify the air from winter smog?",
+      "guideline": "Scientific studies (such as Cummings & Waring 2020 in the Journal of Exposure Science) prove that houseplants have negligible capacity to remove PM2.5 particles or realistic levels of gaseous pollutants in real residential environments. The famous 1989 NASA study was conducted inside tiny, hermetically sealed chambers over multiple days with forced airflow through root charcoal, which does not translate to homes. Plants provide aesthetic and psychological value, but cannot replace mechanical HEPA filtration or mechanical exhaust."
+    },
+    {
+      "keywords": ["commute", "travel", "traffic", "car", "metro", "bus", "bike", "exposure"],
+      "question": "How can I reduce pollution exposure during my daily commute?",
+      "guideline": "1. Mode shift: Underground and elevated metro systems offer significantly lower in-cabin PM2.5 exposure than open two-wheelers, auto-rickshaws, or congested arterial roads. 2. If driving a car, set the climate control to 'Cabin Air Recirculation' mode and verify your cabin air filter is PM2.5/HEPA grade. 3. If walking, cycling, or riding a two-wheeler, wear a well-fitted, certified N95 or FFP2 respirator with an airtight nasal seal. Cloth masks and surgical masks offer virtually zero protection against sub-micron PM2.5 particles. 4. Shift commute timing 30-45 minutes earlier or later to avoid peak rush-hour stop-and-go traffic where vehicle tailpipe plumes are densest."
+    },
+    {
+      "keywords": ["family", "children", "elderly", "asthma", "smog", "baby", "cough"],
+      "question": "What should my family do during severe smog?",
+      "guideline": "1. Children breathe more air per kilogram of body weight than adults and have developing airway epithelium; keep school recess and outdoor sports indoors when AQI > 150. 2. For elderly members and those with cardiovascular or respiratory conditions, ensure an uninterrupted 30-day supply of prescribed inhalers and medications, and establish a 'Clean Room' at home with continuous HEPA filtration and sealed windows. 3. Avoid wet mopping with strong chlorinated or fragranced chemical cleaners that release VOCs into closed rooms. 4. Hydrate adequately to support mucociliary clearance of particulate irritants from the upper airway."
+    },
+    {
+      "keywords": ["emissions", "carbon", "reduce footprint", "sustainability", "eco friendly"],
+      "question": "How can I reduce my personal and household transport emissions?",
+      "guideline": "1. Transition 2-3 commute days per week from single-occupancy petrol/diesel driving to rapid transit (Metro/Bus) or organized carpooling, which cuts individual commute emissions by 60-80%. 2. Switch to an Electric Two-Wheeler or EV, which reduces direct urban tailpipe emissions of PM2.5, NO2, and CO to zero in neighborhood streets. 3. Avoid idling: turning off the vehicle engine at traffic signals exceeding 20 seconds saves fuel and prevents hyper-concentrated toxic exhaust pockets at intersections. 4. Eliminate open waste burning in neighborhoods by reporting municipal solid waste fires immediately via civic apps."
+    }
+  ]
+}
